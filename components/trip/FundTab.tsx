@@ -79,7 +79,7 @@ export default function FundTab({
             </select>
           </label>
           <div className="grid grid-cols-2 gap-3">
-            <label className="block">
+            <label className="block min-w-0">
               <span className="text-sm font-semibold text-ink">Amount</span>
               <input
                 name="amount"
@@ -90,7 +90,7 @@ export default function FundTab({
                 className={inputCls}
               />
             </label>
-            <label className="block">
+            <label className="block min-w-0">
               <span className="text-sm font-semibold text-ink">Currency</span>
               <select name="currency" defaultValue={trip.baseCurrency} className={inputCls}>
                 {currencyOrder.map((c) => (
@@ -102,11 +102,17 @@ export default function FundTab({
             </label>
           </div>
           <div className="grid grid-cols-2 gap-3">
-            <label className="block">
+            <label className="block min-w-0">
               <span className="text-sm font-semibold text-ink">Date</span>
-              <input name="date" type="date" required defaultValue={today} className={inputCls} />
+              <input
+                name="date"
+                type="date"
+                required
+                defaultValue={today}
+                className={inputCls + " min-w-0"}
+              />
             </label>
-            <label className="block">
+            <label className="block min-w-0">
               <span className="text-sm font-semibold text-ink">Note (optional)</span>
               <input name="note" placeholder="cash at airport" className={inputCls} />
             </label>
