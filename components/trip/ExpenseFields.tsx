@@ -47,7 +47,7 @@ export default function ExpenseFields({
       </label>
 
       <div className="grid grid-cols-2 gap-3">
-        <label className="block">
+        <label className="block min-w-0">
           <span className="text-sm font-semibold text-ink">Amount</span>
           <input
             name="amount"
@@ -59,7 +59,7 @@ export default function ExpenseFields({
             className={inputCls}
           />
         </label>
-        <label className="block">
+        <label className="block min-w-0">
           <span className="text-sm font-semibold text-ink">Currency</span>
           <select
             name="currency"
@@ -76,17 +76,17 @@ export default function ExpenseFields({
       </div>
 
       <div className="grid grid-cols-2 gap-3">
-        <label className="block">
+        <label className="block min-w-0">
           <span className="text-sm font-semibold text-ink">Date</span>
           <input
             name="date"
             type="date"
             required
             defaultValue={defaults.date ?? today}
-            className={inputCls}
+            className={inputCls + " min-w-0"}
           />
         </label>
-        <label className="block">
+        <label className="block min-w-0">
           <span className="text-sm font-semibold text-ink">Paid by</span>
           <select name="payer" defaultValue={defaults.payer ?? currentUserId} className={inputCls}>
             {trip.members.map((m) => (
