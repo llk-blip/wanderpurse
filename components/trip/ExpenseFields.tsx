@@ -75,7 +75,7 @@ export default function ExpenseFields({
         </label>
       </div>
 
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <label className="block min-w-0">
           <span className="text-sm font-semibold text-ink">Date</span>
           <input
